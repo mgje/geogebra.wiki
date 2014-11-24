@@ -1,6 +1,12 @@
-### Rückmeldungen zur GeoGebra Fortbildung in Liestal
+### Rückmeldungen zur GeoGebra Fortbildung in Liestal vom 24.11.2014
 
--to edit 
--
+#### Die folgenden Punkte sollten bei einer nächsten Durchführung berücksichtigt werden
+1.) Beispiele mit Bezug zum Lehrplan
+2.) Beispiele zu Kurvenschar und Kurvendiskussion
+3.) CAS im Kontext Schule
+4.) Vergleich zum Taschenrechner
+...
 
-## weitere Links ...
+## Interessante Links
+- [Beispiele zu GeoGebra 5](https://docs.google.com/presentation/d/1ismo-1iM8KCr9PcmxRhTclddoXIKs6WeYHAoCKOswjo/edit#slide=id.g1032631f_0_83)
+- [Werkzeuge für den Mathematikunterricht](https://docs.google.com/presentation/d/1yUTKYEqm9tA0NrW_i_begzdHad-IgdH4g1cZ7Mkjcac/edit#slide=id.p)
