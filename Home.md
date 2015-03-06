@@ -9,6 +9,8 @@
 
 ### Rückmeldungen zur GeoGebra Fortbildung in Baden vom 5.3.2015
 
+#### Wünsche
+* Mehr Input zu Differentialgleichungen
 ...
 
 ## Interessante Links
