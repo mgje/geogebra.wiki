@@ -11,7 +11,7 @@
 
 #### Wünsche
 * Mehr Input zu Differentialgleichungen
-...
+* ...
 
 ## Interessante Links
 - [Beispiele zu GeoGebra 5](https://docs.google.com/presentation/d/1ismo-1iM8KCr9PcmxRhTclddoXIKs6WeYHAoCKOswjo/edit#slide=id.g1032631f_0_83)
