@@ -1,10 +1,12 @@
 ### Rückmeldungen zur GeoGebra Fortbildung in Liestal vom 24.11.2014
 
 #### Die folgenden Punkte sollten bei einer nächsten Durchführung berücksichtigt werden
-1.) Beispiele mit Bezug zum Lehrplan
-2.) Beispiele zu Kurvenschar und Kurvendiskussion
-3.) CAS im Kontext Schule
-4.) Vergleich zum Taschenrechner
+1. Beispiele mit Bezug zum Lehrplan
+- Rolle der Dozierenden
+- Beispiele zu Kurvenschar und Kurvendiskussion
+- CAS im Kontext Schule
+- Vergleich zum Taschenrechner
+
 ...
 
 ## Interessante Links
