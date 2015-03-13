@@ -13,6 +13,14 @@
 * Mehr Input zu Differentialgleichungen
 * ...
 
+### Rückmeldungen aus Muttenz 12.3.2015
+
+#### Wünsche
+* Zeigen, wie man CAS direkt im Browser anwendet
+* konkrete Aufgaben zu DGL zeigen 
+
+
+
 ## Interessante Links
 - [Beispiele zu GeoGebra 5](https://docs.google.com/presentation/d/1ismo-1iM8KCr9PcmxRhTclddoXIKs6WeYHAoCKOswjo/edit#slide=id.g1032631f_0_83)
 - [Werkzeuge für den Mathematikunterricht](https://docs.google.com/presentation/d/1yUTKYEqm9tA0NrW_i_begzdHad-IgdH4g1cZ7Mkjcac/edit#slide=id.p)
